@@ -1,0 +1,25 @@
+/* 
+  Localizable.strings
+  PruebaFaceSDK
+
+  Created by Cristian Garcia on 27/9/25.
+  
+*/
+//Vista Principal
+
+"FaceView.title" = "Face Match";
+"FaceView.compareFace" = "Comparación Facial";
+"FaceView.take" = "Captura tu rostro y compáralo con una foto";
+"FaceView.yourFace" = "Tu Rostro";
+"FaceView.save" = "Capturar";
+"FaceView.yourPicture" = "Tu Foto";
+"FaceView.gallery" = "Galería";
+"FaceView.compareFaceDif" = "Comparar Rostros";
+"FaceView.reset" = "Reiniciar";
+"FaceView.result" = "Resultado";
+"FaceView.cancel" = "Cancelar";
+"FaceView.settings" = "Ir a ajustes";
+"FaceView.ok" = "Vale";
+"FaceView.permission" = "Permiso denegado";
+"FaceView.permissionDetail" = "Debes permitir el acceso a la biblioteca de fotos para usar esta función";
+

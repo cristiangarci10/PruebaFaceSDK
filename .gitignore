@@ -1,0 +1,23 @@
+# Xcode
+DerivedData/
+Build/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+
+# Swift Package Manager
+/.build/
+Packages/
+
+# CocoaPods (si los usas)
+Pods/
+
+# Carthage (si los usas)
+Carthage/Build/
+
+# Archivos temporales
+*.swp
+*.tmp
+*.DS_Store
