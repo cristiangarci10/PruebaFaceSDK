@@ -14,7 +14,7 @@ Permite seleccionar una imagen de la galería o capturarla en vivo con la cámar
 - **Singleton**:  
   `FaceSDKManager` se implementa como singleton para garantizar una única instancia del SDK.
 - **Protocolos y Mocking**:  
-  Se utilizan protocolos para abstraer el SDK y permitir **tests unitarios** sin depender del SDK real.
+  Se utilizan protocolos en especial el que ha sido creado para el SDK obligando asi a las clases que lo implementen a inicializarlo y desinicializarlo. Además de mocks para **tests unitarios**.
 
 ---
 
